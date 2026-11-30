@@ -16,9 +16,7 @@ import lombok.AllArgsConstructor;
 @ToString
 @Data
 public class Circle implements IAreaCalculable {
- feature-add-functionv6
-    @CsvBindByName(column = "radius")
- main
+
     private double radius;
 
     public double calculateArea() {
@@ -62,6 +60,9 @@ public class Circle implements IAreaCalculable {
         } catch (Exception e) {
             System.out.println("Error reading CSV: " + e.getMessage());
         }
+        System.out.println("Helllo");
+        System.out.println("Helllo00");
+
 
 
     }
