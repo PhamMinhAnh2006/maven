@@ -8,7 +8,7 @@ public class Main {
     public static void main(String[] args) {
         log.info("Program started.");
 
- eature-add-functionv5
+
         Square Square1 = new Square(20);
         Triangle Triangle1 = new Triangle(2, 4);
         Circle Circle1 = new Circle(5);
@@ -48,6 +48,7 @@ public class Main {
         System.out.println("Custom " + shape.calculateArea());
 
     }
+
 
 
 

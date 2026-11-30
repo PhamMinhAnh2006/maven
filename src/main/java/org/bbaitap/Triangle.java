@@ -66,6 +66,7 @@ public class Triangle implements IAreaCalculable {
         } catch (Exception e) {
             System.out.println("Error reading CSV: " + e.getMessage());
         }
+        System.out.println("hahahah");
     }
 }
 
