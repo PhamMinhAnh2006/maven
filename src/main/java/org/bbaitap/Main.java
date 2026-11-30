@@ -32,9 +32,9 @@ public class Main {
             log.error("Error reading CSV files: {}", e.getMessage(), e);
         }
 
-        printCustomArea(square1);
-        printCustomArea(triangle1);
-        printCustomArea(circle1);
+        printCustomArea(Square1);
+        printCustomArea(Triangle1);
+        printCustomArea(Circle1);
 
         ArrayList<String> circleList = new ArrayList<>();
         log.warn("circleList is currently empty: {}", true);
